@@ -1,13 +1,93 @@
 [
   {
     "sr": 1,
-    "nsecode": "TORNTPHARM",
-    "name": "Torrent Pharmaceuticals Limited",
-    "bsecode": "500420",
-    "close": 5034,
-    "per_chg": 0.3,
-    "volume": 713250,
-    "added_at": "2026-11-23T22:47:24"
+    "nsecode": "SOLARINDS",
+    "name": "Solar Industries India Limited",
+    "bsecode": "532725",
+    "close": 20100,
+    "per_chg": 3.34,
+    "volume": 252134,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 2,
+    "nsecode": "ESCORTS",
+    "name": "Escorts Kubota Ltd",
+    "bsecode": "500495",
+    "close": 2602.2,
+    "per_chg": 1.01,
+    "volume": 202068,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 3,
+    "nsecode": "MAZDOCK",
+    "name": "Mazagon Dock Shipbuilders Ltd",
+    "bsecode": "543237",
+    "close": 1930,
+    "per_chg": 2.12,
+    "volume": 1647941,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 4,
+    "nsecode": "PARAS",
+    "name": "Paras Defence and Space Technologies Ltd",
+    "bsecode": "543367",
+    "close": 1399.9,
+    "per_chg": 7.47,
+    "volume": 2674404,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 5,
+    "nsecode": "IZMO",
+    "name": "Izmo Limited",
+    "bsecode": "532341",
+    "close": 803.15,
+    "per_chg": 9.95,
+    "volume": 541747,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 6,
+    "nsecode": "JINDRILL",
+    "name": "Jindal Drilling And Industries Limited",
+    "bsecode": "511034",
+    "close": 544.15,
+    "per_chg": 9.96,
+    "volume": 9414714,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 7,
+    "nsecode": "JSLL",
+    "name": "Jeena Sikho Lifecare Ltd",
+    "bsecode": "535446",
+    "close": 332.3,
+    "per_chg": 1.75,
+    "volume": 746557,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 8,
+    "nsecode": "EMMVEE",
+    "name": "Emmvee Photovoltaic Power Ltd",
+    "bsecode": "544608",
+    "close": 272.48,
+    "per_chg": 1.48,
+    "volume": 3337336,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 9,
+    "nsecode": "TIL",
+    "name": "Til Limited",
+    "bsecode": "505196",
+    "close": 223.09,
+    "per_chg": 5,
+    "volume": 185544,
+    "added_at": "2026-12-01T00:12:04"
   },
   {
     "sr": 2,
@@ -28,16 +108,6 @@
     "per_chg": 20,
     "volume": 22013732,
     "added_at": "2026-11-27T20:07:01"
-  },
-  {
-    "sr": 4,
-    "nsecode": "CHOICEIN",
-    "name": "Choice International Ltd",
-    "bsecode": "531358",
-    "close": 770.45,
-    "per_chg": 1.28,
-    "volume": 1491334,
-    "added_at": "2026-11-23T22:47:24"
   },
   {
     "sr": 5,
@@ -90,16 +160,6 @@
     "added_at": "2026-11-26T20:20:23"
   },
   {
-    "sr": 2,
-    "nsecode": "SCHAEFFLER",
-    "name": "Schaeffler India Ltd",
-    "bsecode": "505790",
-    "close": 3701.7,
-    "per_chg": 2.8,
-    "volume": 301091,
-    "added_at": "2026-11-23T22:47:24"
-  },
-  {
     "sr": 3,
     "nsecode": "INOXINDIA",
     "name": "Inox India Ltd",
@@ -150,16 +210,6 @@
     "added_at": "2026-11-25T20:32:42"
   },
   {
-    "sr": 7,
-    "nsecode": "INTELLECT",
-    "name": "Intellect Design Arena Limited",
-    "bsecode": "538835",
-    "close": 601.4,
-    "per_chg": 3.97,
-    "volume": 1384573,
-    "added_at": "2026-11-23T22:47:24"
-  },
-  {
     "sr": 8,
     "nsecode": "SAATVIKGL",
     "name": "Saatvik Green Energy Ltd",
@@ -168,15 +218,5 @@
     "per_chg": 3.94,
     "volume": 202115,
     "added_at": "2026-11-25T20:32:42"
-  },
-  {
-    "sr": 6,
-    "nsecode": "ARVIND",
-    "name": "Arvind Limited",
-    "bsecode": "500101",
-    "close": 537.7,
-    "per_chg": 2.22,
-    "volume": 476295,
-    "added_at": "2026-11-23T22:47:24"
   }
 ]

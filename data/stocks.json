@@ -4,30 +4,150 @@
     "nsecode": "SOLARINDS",
     "name": "Solar Industries India Limited",
     "bsecode": "532725",
-    "close": 20320,
-    "per_chg": 0.27,
-    "volume": 60965,
+    "close": 20550,
+    "per_chg": 1.23,
+    "volume": 143393,
     "added_at": "2026-12-01T00:12:04"
   },
   {
     "sr": 2,
-    "nsecode": "CUMMINSIND",
-    "name": "Cummins India Limited",
-    "bsecode": "500480",
-    "close": 4314.1,
-    "per_chg": 0.7,
-    "volume": 581265,
-    "added_at": "2026-12-02T09:15:54"
+    "nsecode": "NETWEB",
+    "name": "Netweb Technologies India Ltd",
+    "bsecode": "543945",
+    "close": 4478.4,
+    "per_chg": 6.67,
+    "volume": 2111737,
+    "added_at": "2026-12-03T13:39:28"
   },
   {
     "sr": 3,
+    "nsecode": "CUMMINSIND",
+    "name": "Cummins India Limited",
+    "bsecode": "500480",
+    "close": 4337.2,
+    "per_chg": 1.29,
+    "volume": 916335,
+    "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 4,
+    "nsecode": "MAZDOCK",
+    "name": "Mazagon Dock Shipbuilders Ltd",
+    "bsecode": "543237",
+    "close": 1946,
+    "per_chg": 2.05,
+    "volume": 1450008,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 5,
+    "nsecode": "DEEPAKNTR",
+    "name": "Deepak Nitrite Limited",
+    "bsecode": "506401",
+    "close": 1593.7,
+    "per_chg": 2.02,
+    "volume": 468458,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 6,
+    "nsecode": "PARAS",
+    "name": "Paras Defence and Space Technologies Ltd",
+    "bsecode": "543367",
+    "close": 1431.9,
+    "per_chg": 0.36,
+    "volume": 937099,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 7,
     "nsecode": "AEGISLOG",
     "name": "Aegis Logistics Ltd",
     "bsecode": "500003",
-    "close": 1333.9,
-    "per_chg": 4.16,
-    "volume": 2021197,
+    "close": 1372.4,
+    "per_chg": 2.05,
+    "volume": 1248762,
     "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 8,
+    "nsecode": "JUBLINGREA",
+    "name": "Jubilant Ingrevia Ltd",
+    "bsecode": "543271",
+    "close": 607.5,
+    "per_chg": 3.35,
+    "volume": 235730,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 9,
+    "nsecode": "HNDFDS",
+    "name": "Hindustan Foods Ltd",
+    "bsecode": "519126",
+    "close": 569.65,
+    "per_chg": 0.02,
+    "volume": 26659,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 10,
+    "nsecode": "SKIPPER",
+    "name": "Skipper Limited",
+    "bsecode": "538562",
+    "close": 530.25,
+    "per_chg": 3.47,
+    "volume": 1712162,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 11,
+    "nsecode": "SHAKTIPUMP",
+    "name": "Shakti Pumps (india) Limited",
+    "bsecode": "531431",
+    "close": 382.75,
+    "per_chg": 8.74,
+    "volume": 44881853,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 12,
+    "nsecode": "JSLL",
+    "name": "Jeena Sikho Lifecare Ltd",
+    "bsecode": "535446",
+    "close": 353.8,
+    "per_chg": 4.74,
+    "volume": 1127154,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 13,
+    "nsecode": "HAPPSTMNDS",
+    "name": "Happiest Minds Technologies Ltd",
+    "bsecode": "543227",
+    "close": 308.6,
+    "per_chg": 10,
+    "volume": 48517954,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 14,
+    "nsecode": "SUVEN",
+    "name": "Suven Life Sciences Limited",
+    "bsecode": "530239",
+    "close": 303.65,
+    "per_chg": 3.95,
+    "volume": 782073,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 15,
+    "nsecode": "EMMVEE",
+    "name": "Emmvee Photovoltaic Power Ltd",
+    "bsecode": "544608",
+    "close": 269.3,
+    "per_chg": 1.32,
+    "volume": 1027982,
+    "added_at": "2026-12-01T00:12:04"
   },
   {
     "sr": 4,
@@ -120,26 +240,6 @@
     "added_at": "2026-12-01T00:12:04"
   },
   {
-    "sr": 3,
-    "nsecode": "MAZDOCK",
-    "name": "Mazagon Dock Shipbuilders Ltd",
-    "bsecode": "543237",
-    "close": 1930,
-    "per_chg": 2.12,
-    "volume": 1647941,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 4,
-    "nsecode": "PARAS",
-    "name": "Paras Defence and Space Technologies Ltd",
-    "bsecode": "543367",
-    "close": 1399.9,
-    "per_chg": 7.47,
-    "volume": 2674404,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 6,
     "nsecode": "JINDRILL",
     "name": "Jindal Drilling And Industries Limited",
@@ -147,26 +247,6 @@
     "close": 544.15,
     "per_chg": 9.96,
     "volume": 9414714,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 7,
-    "nsecode": "JSLL",
-    "name": "Jeena Sikho Lifecare Ltd",
-    "bsecode": "535446",
-    "close": 332.3,
-    "per_chg": 1.75,
-    "volume": 746557,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 8,
-    "nsecode": "EMMVEE",
-    "name": "Emmvee Photovoltaic Power Ltd",
-    "bsecode": "544608",
-    "close": 272.48,
-    "per_chg": 1.48,
-    "volume": 3337336,
     "added_at": "2026-12-01T00:12:04"
   },
   {
@@ -210,16 +290,6 @@
     "added_at": "2026-11-26T20:20:23"
   },
   {
-    "sr": 7,
-    "nsecode": "HCG",
-    "name": "Healthcare Global Enterprises Limited",
-    "bsecode": "539787",
-    "close": 639.4,
-    "per_chg": 1.06,
-    "volume": 60230,
-    "added_at": "2026-11-25T20:32:42"
-  },
-  {
     "sr": 8,
     "nsecode": "AMAGI",
     "name": "Amagi Media Labs Ltd",
@@ -240,16 +310,6 @@
     "added_at": "2026-11-26T20:20:23"
   },
   {
-    "sr": 3,
-    "nsecode": "INOXINDIA",
-    "name": "Inox India Ltd",
-    "bsecode": "544046",
-    "close": 2162.8,
-    "per_chg": 1.19,
-    "volume": 113751,
-    "added_at": "2026-11-25T20:32:42"
-  },
-  {
     "sr": 4,
     "nsecode": "KAJARIACER",
     "name": "Kajaria Ceramics Limited",
@@ -260,16 +320,6 @@
     "added_at": "2026-11-26T20:20:23"
   },
   {
-    "sr": 5,
-    "nsecode": "ABSLAMC",
-    "name": "Aditya Birla Sun Life AMC Ltd",
-    "bsecode": "543374",
-    "close": 992.15,
-    "per_chg": 3.49,
-    "volume": 397837,
-    "added_at": "2026-11-25T20:32:42"
-  },
-  {
     "sr": 10,
     "nsecode": "TATAINVEST",
     "name": "Tata Investment Corporation Limited",
@@ -278,25 +328,5 @@
     "per_chg": -0.16,
     "volume": 122431,
     "added_at": "2026-11-26T20:20:23"
-  },
-  {
-    "sr": 3,
-    "nsecode": "DALBHARAT",
-    "name": "Dalmia Bharat Limited",
-    "bsecode": "533309",
-    "close": 1586.8,
-    "per_chg": 1.43,
-    "volume": 153019,
-    "added_at": "2026-11-25T20:32:42"
-  },
-  {
-    "sr": 8,
-    "nsecode": "SAATVIKGL",
-    "name": "Saatvik Green Energy Ltd",
-    "bsecode": null,
-    "close": 371.95,
-    "per_chg": 3.94,
-    "volume": 202115,
-    "added_at": "2026-11-25T20:32:42"
   }
 ]

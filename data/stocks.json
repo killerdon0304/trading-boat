@@ -1,6 +1,106 @@
 [
   {
     "sr": 1,
+    "nsecode": "MTARTECH",
+    "name": "MTAR Technologies Ltd",
+    "bsecode": "543270",
+    "close": 7019,
+    "per_chg": -0.1,
+    "volume": 290719,
+    "added_at": "2026-12-04T19:48:58"
+  },
+  {
+    "sr": 2,
+    "nsecode": "CUMMINSIND",
+    "name": "Cummins India Limited",
+    "bsecode": "500480",
+    "close": 4321,
+    "per_chg": -0.37,
+    "volume": 743095,
+    "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 3,
+    "nsecode": "DEEPAKNTR",
+    "name": "Deepak Nitrite Limited",
+    "bsecode": "506401",
+    "close": 1596.4,
+    "per_chg": 0.17,
+    "volume": 189006,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 4,
+    "nsecode": "PARAS",
+    "name": "Paras Defence and Space Technologies Ltd",
+    "bsecode": "543367",
+    "close": 1533.5,
+    "per_chg": 7.1,
+    "volume": 21806645,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 5,
+    "nsecode": "AEGISLOG",
+    "name": "Aegis Logistics Ltd",
+    "bsecode": "500003",
+    "close": 1399.5,
+    "per_chg": 1.97,
+    "volume": 883535,
+    "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 6,
+    "nsecode": "NIBE",
+    "name": "NIBE Ltd",
+    "bsecode": "535136",
+    "close": 1191.1,
+    "per_chg": -0.96,
+    "volume": 92485,
+    "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 7,
+    "nsecode": "JUBLINGREA",
+    "name": "Jubilant Ingrevia Ltd",
+    "bsecode": "543271",
+    "close": 605.25,
+    "per_chg": -0.37,
+    "volume": 181948,
+    "added_at": "2026-12-03T13:39:28"
+  },
+  {
+    "sr": 8,
+    "nsecode": "SUMICHEM",
+    "name": "Sumitomo Chemical India Ltd",
+    "bsecode": "542920",
+    "close": 358,
+    "per_chg": 2.79,
+    "volume": 583032,
+    "added_at": "2026-12-04T19:48:58"
+  },
+  {
+    "sr": 9,
+    "nsecode": "JSLL",
+    "name": "Jeena Sikho Lifecare Ltd",
+    "bsecode": "535446",
+    "close": 350.5,
+    "per_chg": -0.93,
+    "volume": 539584,
+    "added_at": "2026-12-01T00:12:04"
+  },
+  {
+    "sr": 10,
+    "nsecode": "PRAJIND",
+    "name": "Praj Industries Limited",
+    "bsecode": "522205",
+    "close": 256.29,
+    "per_chg": 1.27,
+    "volume": 2107291,
+    "added_at": "2026-12-02T09:15:54"
+  },
+  {
+    "sr": 1,
     "nsecode": "SOLARINDS",
     "name": "Solar Industries India Limited",
     "bsecode": "532725",
@@ -20,16 +120,6 @@
     "added_at": "2026-12-03T13:39:28"
   },
   {
-    "sr": 3,
-    "nsecode": "CUMMINSIND",
-    "name": "Cummins India Limited",
-    "bsecode": "500480",
-    "close": 4337.2,
-    "per_chg": 1.29,
-    "volume": 916335,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
     "sr": 4,
     "nsecode": "MAZDOCK",
     "name": "Mazagon Dock Shipbuilders Ltd",
@@ -38,46 +128,6 @@
     "per_chg": 2.05,
     "volume": 1450008,
     "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 5,
-    "nsecode": "DEEPAKNTR",
-    "name": "Deepak Nitrite Limited",
-    "bsecode": "506401",
-    "close": 1593.7,
-    "per_chg": 2.02,
-    "volume": 468458,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 6,
-    "nsecode": "PARAS",
-    "name": "Paras Defence and Space Technologies Ltd",
-    "bsecode": "543367",
-    "close": 1431.9,
-    "per_chg": 0.36,
-    "volume": 937099,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 7,
-    "nsecode": "AEGISLOG",
-    "name": "Aegis Logistics Ltd",
-    "bsecode": "500003",
-    "close": 1372.4,
-    "per_chg": 2.05,
-    "volume": 1248762,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 8,
-    "nsecode": "JUBLINGREA",
-    "name": "Jubilant Ingrevia Ltd",
-    "bsecode": "543271",
-    "close": 607.5,
-    "per_chg": 3.35,
-    "volume": 235730,
-    "added_at": "2026-12-03T13:39:28"
   },
   {
     "sr": 9,
@@ -110,16 +160,6 @@
     "added_at": "2026-12-03T13:39:28"
   },
   {
-    "sr": 12,
-    "nsecode": "JSLL",
-    "name": "Jeena Sikho Lifecare Ltd",
-    "bsecode": "535446",
-    "close": 353.8,
-    "per_chg": 4.74,
-    "volume": 1127154,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 13,
     "nsecode": "HAPPSTMNDS",
     "name": "Happiest Minds Technologies Ltd",
@@ -148,16 +188,6 @@
     "per_chg": 1.32,
     "volume": 1027982,
     "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 4,
-    "nsecode": "NIBE",
-    "name": "NIBE Ltd",
-    "bsecode": "535136",
-    "close": 1225.8,
-    "per_chg": 7.94,
-    "volume": 792228,
-    "added_at": "2026-12-02T09:15:54"
   },
   {
     "sr": 5,
@@ -197,16 +227,6 @@
     "close": 409.75,
     "per_chg": 5.65,
     "volume": 3391348,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 9,
-    "nsecode": "PRAJIND",
-    "name": "Praj Industries Limited",
-    "bsecode": "522205",
-    "close": 255.56,
-    "per_chg": 3.43,
-    "volume": 3418294,
     "added_at": "2026-12-02T09:15:54"
   },
   {
@@ -278,55 +298,5 @@
     "per_chg": 0.47,
     "volume": 1094312,
     "added_at": "2026-11-27T20:07:01"
-  },
-  {
-    "sr": 6,
-    "nsecode": "TATATECH",
-    "name": "Tata Technologies Ltd",
-    "bsecode": "544028",
-    "close": 705.2,
-    "per_chg": 0.69,
-    "volume": 622033,
-    "added_at": "2026-11-26T20:20:23"
-  },
-  {
-    "sr": 8,
-    "nsecode": "AMAGI",
-    "name": "Amagi Media Labs Ltd",
-    "bsecode": "544679",
-    "close": 584.65,
-    "per_chg": 0.32,
-    "volume": 137771,
-    "added_at": "2026-11-26T20:20:23"
-  },
-  {
-    "sr": 9,
-    "nsecode": "SANGHVIMOV",
-    "name": "Sanghvi Movers Limited",
-    "bsecode": "530073",
-    "close": 397.9,
-    "per_chg": 0.32,
-    "volume": 283763,
-    "added_at": "2026-11-26T20:20:23"
-  },
-  {
-    "sr": 4,
-    "nsecode": "KAJARIACER",
-    "name": "Kajaria Ceramics Limited",
-    "bsecode": "500233",
-    "close": 1223.4,
-    "per_chg": 1.44,
-    "volume": 336908,
-    "added_at": "2026-11-26T20:20:23"
-  },
-  {
-    "sr": 10,
-    "nsecode": "TATAINVEST",
-    "name": "Tata Investment Corporation Limited",
-    "bsecode": "501301",
-    "close": 581.25,
-    "per_chg": -0.16,
-    "volume": 122431,
-    "added_at": "2026-11-26T20:20:23"
   }
 ]

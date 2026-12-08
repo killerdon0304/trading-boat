@@ -1,6 +1,66 @@
 [
   {
     "sr": 1,
+    "nsecode": "GALAXYSURF",
+    "name": "Galaxy Surfactants Ltd",
+    "bsecode": "540935",
+    "close": 2314.6,
+    "per_chg": 1.77,
+    "volume": 31953,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 2,
+    "nsecode": "AVALON",
+    "name": "Avalon Technologies Ltd",
+    "bsecode": "543896",
+    "close": 2218,
+    "per_chg": 8.4,
+    "volume": 869779,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 3,
+    "nsecode": "CARERATING",
+    "name": "CARE Ratings Ltd",
+    "bsecode": "534804",
+    "close": 1635.9,
+    "per_chg": 2.16,
+    "volume": 74265,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 4,
+    "nsecode": "GRANULES",
+    "name": "Granules India Limited",
+    "bsecode": "532482",
+    "close": 847,
+    "per_chg": 1.05,
+    "volume": 1307368,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 5,
+    "nsecode": "HSCL",
+    "name": "Himadri Speciality Chemical Limited",
+    "bsecode": "500184",
+    "close": 614.1,
+    "per_chg": 8.88,
+    "volume": 36992082,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 6,
+    "nsecode": "APCOTEXIND",
+    "name": "Apcotex Industries Limited",
+    "bsecode": "523694",
+    "close": 568.8,
+    "per_chg": 8.91,
+    "volume": 12157393,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 1,
     "nsecode": "MTARTECH",
     "name": "MTAR Technologies Ltd",
     "bsecode": "543270",

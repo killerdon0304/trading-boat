@@ -30,16 +30,6 @@
     "added_at": "2026-12-03T13:39:28"
   },
   {
-    "sr": 4,
-    "nsecode": "PARAS",
-    "name": "Paras Defence and Space Technologies Ltd",
-    "bsecode": "543367",
-    "close": 1533.5,
-    "per_chg": 7.1,
-    "volume": 21806645,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 5,
     "nsecode": "AEGISLOG",
     "name": "Aegis Logistics Ltd",
@@ -80,16 +70,6 @@
     "added_at": "2026-12-04T19:48:58"
   },
   {
-    "sr": 9,
-    "nsecode": "JSLL",
-    "name": "Jeena Sikho Lifecare Ltd",
-    "bsecode": "535446",
-    "close": 350.5,
-    "per_chg": -0.93,
-    "volume": 539584,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 10,
     "nsecode": "PRAJIND",
     "name": "Praj Industries Limited",
@@ -100,16 +80,6 @@
     "added_at": "2026-12-02T09:15:54"
   },
   {
-    "sr": 1,
-    "nsecode": "SOLARINDS",
-    "name": "Solar Industries India Limited",
-    "bsecode": "532725",
-    "close": 20550,
-    "per_chg": 1.23,
-    "volume": 143393,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 2,
     "nsecode": "NETWEB",
     "name": "Netweb Technologies India Ltd",
@@ -118,16 +88,6 @@
     "per_chg": 6.67,
     "volume": 2111737,
     "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 4,
-    "nsecode": "MAZDOCK",
-    "name": "Mazagon Dock Shipbuilders Ltd",
-    "bsecode": "543237",
-    "close": 1946,
-    "per_chg": 2.05,
-    "volume": 1450008,
-    "added_at": "2026-12-01T00:12:04"
   },
   {
     "sr": 9,
@@ -180,16 +140,6 @@
     "added_at": "2026-12-03T13:39:28"
   },
   {
-    "sr": 15,
-    "nsecode": "EMMVEE",
-    "name": "Emmvee Photovoltaic Power Ltd",
-    "bsecode": "544608",
-    "close": 269.3,
-    "per_chg": 1.32,
-    "volume": 1027982,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
     "sr": 5,
     "nsecode": "VMART",
     "name": "V-mart Retail Limited",
@@ -198,16 +148,6 @@
     "per_chg": 3.51,
     "volume": 110295,
     "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 6,
-    "nsecode": "IZMO",
-    "name": "Izmo Limited",
-    "bsecode": "532341",
-    "close": 801.4,
-    "per_chg": 2.08,
-    "volume": 47401,
-    "added_at": "2026-12-01T00:12:04"
   },
   {
     "sr": 7,
@@ -238,65 +178,5 @@
     "per_chg": 5.26,
     "volume": 392652,
     "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 11,
-    "nsecode": "TIL",
-    "name": "Til Limited",
-    "bsecode": "505196",
-    "close": 230.52,
-    "per_chg": 1.98,
-    "volume": 69660,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 2,
-    "nsecode": "ESCORTS",
-    "name": "Escorts Kubota Ltd",
-    "bsecode": "500495",
-    "close": 2602.2,
-    "per_chg": 1.01,
-    "volume": 202068,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 6,
-    "nsecode": "JINDRILL",
-    "name": "Jindal Drilling And Industries Limited",
-    "bsecode": "511034",
-    "close": 544.15,
-    "per_chg": 9.96,
-    "volume": 9414714,
-    "added_at": "2026-12-01T00:12:04"
-  },
-  {
-    "sr": 2,
-    "nsecode": "BDL",
-    "name": "Bharat Dynamics Ltd",
-    "bsecode": "541143",
-    "close": 1077.5,
-    "per_chg": 4.13,
-    "volume": 3361533,
-    "added_at": "2026-11-27T20:07:01"
-  },
-  {
-    "sr": 3,
-    "nsecode": "WAAREERTL",
-    "name": "Waaree Renewables Technologies Ltd",
-    "bsecode": "534618",
-    "close": 825.7,
-    "per_chg": 20,
-    "volume": 22013732,
-    "added_at": "2026-11-27T20:07:01"
-  },
-  {
-    "sr": 5,
-    "nsecode": "TITAGARH",
-    "name": "Titagarh Rail Systems Ltd",
-    "bsecode": "532966",
-    "close": 751.35,
-    "per_chg": 0.47,
-    "volume": 1094312,
-    "added_at": "2026-11-27T20:07:01"
   }
 ]

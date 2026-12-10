@@ -1,6 +1,76 @@
 [
   {
     "sr": 1,
+    "nsecode": "APARINDS",
+    "name": "Apar Industries Limited",
+    "bsecode": "532259",
+    "close": 15817,
+    "per_chg": 1,
+    "volume": 171522,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 2,
+    "nsecode": "AZAD",
+    "name": "Azad Engineering Ltd",
+    "bsecode": "544061",
+    "close": 2710.1,
+    "per_chg": 4.23,
+    "volume": 1165105,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 3,
+    "nsecode": "CARERATING",
+    "name": "CARE Ratings Ltd",
+    "bsecode": "534804",
+    "close": 1643.2,
+    "per_chg": 0.45,
+    "volume": 36180,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 4,
+    "nsecode": "NAUKRI",
+    "name": "Info Edge (india) Limited",
+    "bsecode": "532777",
+    "close": 1300,
+    "per_chg": 6.78,
+    "volume": 3971645,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 5,
+    "nsecode": "COCHINSHIP",
+    "name": "Cochin Shipyard Ltd",
+    "bsecode": "540678",
+    "close": 1148.9,
+    "per_chg": 0.52,
+    "volume": 2015472,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 6,
+    "nsecode": "DREDGECORP",
+    "name": "Dredging Corporation Of India Limited",
+    "bsecode": "523618",
+    "close": 834.35,
+    "per_chg": 3.21,
+    "volume": 273804,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 7,
+    "nsecode": "STALLION",
+    "name": "Stallion India Fluorochemicals Ltd",
+    "bsecode": "544342",
+    "close": 199.83,
+    "per_chg": 4.69,
+    "volume": 1351624,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 1,
     "nsecode": "GALAXYSURF",
     "name": "Galaxy Surfactants Ltd",
     "bsecode": "540935",
@@ -17,16 +87,6 @@
     "close": 2218,
     "per_chg": 8.4,
     "volume": 869779,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 3,
-    "nsecode": "CARERATING",
-    "name": "CARE Ratings Ltd",
-    "bsecode": "534804",
-    "close": 1635.9,
-    "per_chg": 2.16,
-    "volume": 74265,
     "added_at": "2026-12-08T22:30:57"
   },
   {
@@ -70,16 +130,6 @@
     "added_at": "2026-12-04T19:48:58"
   },
   {
-    "sr": 2,
-    "nsecode": "CUMMINSIND",
-    "name": "Cummins India Limited",
-    "bsecode": "500480",
-    "close": 4321,
-    "per_chg": -0.37,
-    "volume": 743095,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
     "sr": 3,
     "nsecode": "DEEPAKNTR",
     "name": "Deepak Nitrite Limited",
@@ -88,26 +138,6 @@
     "per_chg": 0.17,
     "volume": 189006,
     "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 5,
-    "nsecode": "AEGISLOG",
-    "name": "Aegis Logistics Ltd",
-    "bsecode": "500003",
-    "close": 1399.5,
-    "per_chg": 1.97,
-    "volume": 883535,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 6,
-    "nsecode": "NIBE",
-    "name": "NIBE Ltd",
-    "bsecode": "535136",
-    "close": 1191.1,
-    "per_chg": -0.96,
-    "volume": 92485,
-    "added_at": "2026-12-02T09:15:54"
   },
   {
     "sr": 7,
@@ -128,16 +158,6 @@
     "per_chg": 2.79,
     "volume": 583032,
     "added_at": "2026-12-04T19:48:58"
-  },
-  {
-    "sr": 10,
-    "nsecode": "PRAJIND",
-    "name": "Praj Industries Limited",
-    "bsecode": "522205",
-    "close": 256.29,
-    "per_chg": 1.27,
-    "volume": 2107291,
-    "added_at": "2026-12-02T09:15:54"
   },
   {
     "sr": 2,
@@ -198,45 +218,5 @@
     "per_chg": 3.95,
     "volume": 782073,
     "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 5,
-    "nsecode": "VMART",
-    "name": "V-mart Retail Limited",
-    "bsecode": "534976",
-    "close": 816.2,
-    "per_chg": 3.51,
-    "volume": 110295,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 7,
-    "nsecode": "GSPCROP",
-    "name": "GSP Crop Science Ltd",
-    "bsecode": "544733",
-    "close": 517.8,
-    "per_chg": 5.34,
-    "volume": 408582,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 8,
-    "nsecode": "BORORENEW",
-    "name": "Borosil Renewables Ltd",
-    "bsecode": "502219",
-    "close": 409.75,
-    "per_chg": 5.65,
-    "volume": 3391348,
-    "added_at": "2026-12-02T09:15:54"
-  },
-  {
-    "sr": 10,
-    "nsecode": "HUHTAMAKI",
-    "name": "Huhtamaki India Ltd",
-    "bsecode": "509820",
-    "close": 239.9,
-    "per_chg": 5.26,
-    "volume": 392652,
-    "added_at": "2026-12-02T09:15:54"
   }
 ]

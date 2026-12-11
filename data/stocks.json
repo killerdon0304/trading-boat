@@ -1,22 +1,62 @@
 [
   {
     "sr": 1,
+    "nsecode": "AZAD",
+    "name": "Azad Engineering Ltd",
+    "bsecode": "544061",
+    "close": 2723.2,
+    "per_chg": 0.12,
+    "volume": 101711,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 2,
+    "nsecode": "NAUKRI",
+    "name": "Info Edge (india) Limited",
+    "bsecode": "532777",
+    "close": 1291.4,
+    "per_chg": 0.65,
+    "volume": 104023,
+    "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 3,
+    "nsecode": "CARBORUNIV",
+    "name": "Carborundum Universal Limited",
+    "bsecode": "513375",
+    "close": 1153.9,
+    "per_chg": 11.47,
+    "volume": 5086883,
+    "added_at": "2026-12-11T04:33:15"
+  },
+  {
+    "sr": 4,
+    "nsecode": "APCOTEXIND",
+    "name": "Apcotex Industries Limited",
+    "bsecode": "523694",
+    "close": 530.55,
+    "per_chg": 3.53,
+    "volume": 105008,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 5,
+    "nsecode": "SWIGGY",
+    "name": "Swiggy Ltd",
+    "bsecode": "544285",
+    "close": 199.83,
+    "per_chg": 3.65,
+    "volume": 31538253,
+    "added_at": "2026-12-11T04:33:15"
+  },
+  {
+    "sr": 1,
     "nsecode": "APARINDS",
     "name": "Apar Industries Limited",
     "bsecode": "532259",
     "close": 15817,
     "per_chg": 1,
     "volume": 171522,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 2,
-    "nsecode": "AZAD",
-    "name": "Azad Engineering Ltd",
-    "bsecode": "544061",
-    "close": 2710.1,
-    "per_chg": 4.23,
-    "volume": 1165105,
     "added_at": "2026-12-10T01:37:47"
   },
   {
@@ -28,16 +68,6 @@
     "per_chg": 0.45,
     "volume": 36180,
     "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 4,
-    "nsecode": "NAUKRI",
-    "name": "Info Edge (india) Limited",
-    "bsecode": "532777",
-    "close": 1300,
-    "per_chg": 6.78,
-    "volume": 3971645,
-    "added_at": "2026-12-10T01:37:47"
   },
   {
     "sr": 5,
@@ -110,16 +140,6 @@
     "added_at": "2026-12-08T22:30:57"
   },
   {
-    "sr": 6,
-    "nsecode": "APCOTEXIND",
-    "name": "Apcotex Industries Limited",
-    "bsecode": "523694",
-    "close": 568.8,
-    "per_chg": 8.91,
-    "volume": 12157393,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
     "sr": 1,
     "nsecode": "MTARTECH",
     "name": "MTAR Technologies Ltd",
@@ -130,26 +150,6 @@
     "added_at": "2026-12-04T19:48:58"
   },
   {
-    "sr": 3,
-    "nsecode": "DEEPAKNTR",
-    "name": "Deepak Nitrite Limited",
-    "bsecode": "506401",
-    "close": 1596.4,
-    "per_chg": 0.17,
-    "volume": 189006,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 7,
-    "nsecode": "JUBLINGREA",
-    "name": "Jubilant Ingrevia Ltd",
-    "bsecode": "543271",
-    "close": 605.25,
-    "per_chg": -0.37,
-    "volume": 181948,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
     "sr": 8,
     "nsecode": "SUMICHEM",
     "name": "Sumitomo Chemical India Ltd",
@@ -158,65 +158,5 @@
     "per_chg": 2.79,
     "volume": 583032,
     "added_at": "2026-12-04T19:48:58"
-  },
-  {
-    "sr": 2,
-    "nsecode": "NETWEB",
-    "name": "Netweb Technologies India Ltd",
-    "bsecode": "543945",
-    "close": 4478.4,
-    "per_chg": 6.67,
-    "volume": 2111737,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 9,
-    "nsecode": "HNDFDS",
-    "name": "Hindustan Foods Ltd",
-    "bsecode": "519126",
-    "close": 569.65,
-    "per_chg": 0.02,
-    "volume": 26659,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 10,
-    "nsecode": "SKIPPER",
-    "name": "Skipper Limited",
-    "bsecode": "538562",
-    "close": 530.25,
-    "per_chg": 3.47,
-    "volume": 1712162,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 11,
-    "nsecode": "SHAKTIPUMP",
-    "name": "Shakti Pumps (india) Limited",
-    "bsecode": "531431",
-    "close": 382.75,
-    "per_chg": 8.74,
-    "volume": 44881853,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 13,
-    "nsecode": "HAPPSTMNDS",
-    "name": "Happiest Minds Technologies Ltd",
-    "bsecode": "543227",
-    "close": 308.6,
-    "per_chg": 10,
-    "volume": 48517954,
-    "added_at": "2026-12-03T13:39:28"
-  },
-  {
-    "sr": 14,
-    "nsecode": "SUVEN",
-    "name": "Suven Life Sciences Limited",
-    "bsecode": "530239",
-    "close": 303.65,
-    "per_chg": 3.95,
-    "volume": 782073,
-    "added_at": "2026-12-03T13:39:28"
   }
 ]

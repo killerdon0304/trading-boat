@@ -4,9 +4,9 @@
     "nsecode": "AZAD",
     "name": "Azad Engineering Ltd",
     "bsecode": "544061",
-    "close": 2723.2,
-    "per_chg": 0.12,
-    "volume": 101711,
+    "close": 2707,
+    "per_chg": -0.48,
+    "volume": 312203,
     "added_at": "2026-12-10T01:37:47"
   },
   {
@@ -14,10 +14,40 @@
     "nsecode": "NAUKRI",
     "name": "Info Edge (india) Limited",
     "bsecode": "532777",
-    "close": 1291.4,
-    "per_chg": 0.65,
-    "volume": 104023,
+    "close": 1275,
+    "per_chg": -0.62,
+    "volume": 555287,
     "added_at": "2026-12-10T01:37:47"
+  },
+  {
+    "sr": 3,
+    "nsecode": "HSCL",
+    "name": "Himadri Speciality Chemical Limited",
+    "bsecode": "500184",
+    "close": 599.9,
+    "per_chg": -0.59,
+    "volume": 1062177,
+    "added_at": "2026-12-08T22:30:57"
+  },
+  {
+    "sr": 4,
+    "nsecode": "DEEDEV",
+    "name": "DEE Development Engineers Ltd",
+    "bsecode": null,
+    "close": 555.45,
+    "per_chg": 1.54,
+    "volume": 297972,
+    "added_at": "2026-12-12T04:23:20"
+  },
+  {
+    "sr": 5,
+    "nsecode": "SWIGGY",
+    "name": "Swiggy Ltd",
+    "bsecode": "544285",
+    "close": 217.23,
+    "per_chg": 12.67,
+    "volume": 242289392,
+    "added_at": "2026-12-11T04:33:15"
   },
   {
     "sr": 3,
@@ -38,16 +68,6 @@
     "per_chg": 3.53,
     "volume": 105008,
     "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 5,
-    "nsecode": "SWIGGY",
-    "name": "Swiggy Ltd",
-    "bsecode": "544285",
-    "close": 199.83,
-    "per_chg": 3.65,
-    "volume": 31538253,
-    "added_at": "2026-12-11T04:33:15"
   },
   {
     "sr": 1,
@@ -128,35 +148,5 @@
     "per_chg": 1.05,
     "volume": 1307368,
     "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 5,
-    "nsecode": "HSCL",
-    "name": "Himadri Speciality Chemical Limited",
-    "bsecode": "500184",
-    "close": 614.1,
-    "per_chg": 8.88,
-    "volume": 36992082,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 1,
-    "nsecode": "MTARTECH",
-    "name": "MTAR Technologies Ltd",
-    "bsecode": "543270",
-    "close": 7019,
-    "per_chg": -0.1,
-    "volume": 290719,
-    "added_at": "2026-12-04T19:48:58"
-  },
-  {
-    "sr": 8,
-    "nsecode": "SUMICHEM",
-    "name": "Sumitomo Chemical India Ltd",
-    "bsecode": "542920",
-    "close": 358,
-    "per_chg": 2.79,
-    "volume": 583032,
-    "added_at": "2026-12-04T19:48:58"
   }
 ]

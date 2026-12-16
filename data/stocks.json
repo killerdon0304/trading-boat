@@ -1,6 +1,16 @@
 [
   {
     "sr": 1,
+    "nsecode": "KRN",
+    "name": "KRN Heat Exchanger and Refrigeration Ltd",
+    "bsecode": "544263",
+    "close": 1048.35,
+    "per_chg": 1.03,
+    "volume": 310460,
+    "added_at": "2026-12-16T20:22:33"
+  },
+  {
+    "sr": 1,
     "nsecode": "SUPRIYA",
     "name": "Supriya Lifescience Ltd",
     "bsecode": "543434",

@@ -1,6 +1,16 @@
 [
   {
     "sr": 1,
+    "nsecode": "SUPRIYA",
+    "name": "Supriya Lifescience Ltd",
+    "bsecode": "543434",
+    "close": 696.6,
+    "per_chg": -0.46,
+    "volume": 23736,
+    "added_at": "2026-12-16T05:07:05"
+  },
+  {
+    "sr": 1,
     "nsecode": "SHRIPISTON",
     "name": "Shriram Pistons & Rings Limited",
     "bsecode": null,
@@ -50,16 +60,6 @@
     "added_at": "2026-12-10T01:37:47"
   },
   {
-    "sr": 3,
-    "nsecode": "HSCL",
-    "name": "Himadri Speciality Chemical Limited",
-    "bsecode": "500184",
-    "close": 599.9,
-    "per_chg": -0.59,
-    "volume": 1062177,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
     "sr": 4,
     "nsecode": "DEEDEV",
     "name": "DEE Development Engineers Ltd",
@@ -90,16 +90,6 @@
     "added_at": "2026-12-11T04:33:15"
   },
   {
-    "sr": 4,
-    "nsecode": "APCOTEXIND",
-    "name": "Apcotex Industries Limited",
-    "bsecode": "523694",
-    "close": 530.55,
-    "per_chg": 3.53,
-    "volume": 105008,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
     "sr": 1,
     "nsecode": "APARINDS",
     "name": "Apar Industries Limited",
@@ -108,16 +98,6 @@
     "per_chg": 1,
     "volume": 171522,
     "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 3,
-    "nsecode": "CARERATING",
-    "name": "CARE Ratings Ltd",
-    "bsecode": "534804",
-    "close": 1643.2,
-    "per_chg": 0.45,
-    "volume": 36180,
-    "added_at": "2026-12-08T22:30:57"
   },
   {
     "sr": 5,
@@ -148,35 +128,5 @@
     "per_chg": 4.69,
     "volume": 1351624,
     "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 1,
-    "nsecode": "GALAXYSURF",
-    "name": "Galaxy Surfactants Ltd",
-    "bsecode": "540935",
-    "close": 2314.6,
-    "per_chg": 1.77,
-    "volume": 31953,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 2,
-    "nsecode": "AVALON",
-    "name": "Avalon Technologies Ltd",
-    "bsecode": "543896",
-    "close": 2218,
-    "per_chg": 8.4,
-    "volume": 869779,
-    "added_at": "2026-12-08T22:30:57"
-  },
-  {
-    "sr": 4,
-    "nsecode": "GRANULES",
-    "name": "Granules India Limited",
-    "bsecode": "532482",
-    "close": 847,
-    "per_chg": 1.05,
-    "volume": 1307368,
-    "added_at": "2026-12-08T22:30:57"
   }
 ]

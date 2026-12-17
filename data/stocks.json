@@ -4,10 +4,30 @@
     "nsecode": "KRN",
     "name": "KRN Heat Exchanger and Refrigeration Ltd",
     "bsecode": "544263",
-    "close": 1048.35,
-    "per_chg": 1.03,
-    "volume": 310460,
+    "close": 1079,
+    "per_chg": 2.92,
+    "volume": 917742,
     "added_at": "2026-12-16T20:22:33"
+  },
+  {
+    "sr": 2,
+    "nsecode": "CGPOWER",
+    "name": "CG Power and Industrial Solutions Ltd",
+    "bsecode": "500093",
+    "close": 814,
+    "per_chg": 2.78,
+    "volume": 6857887,
+    "added_at": "2026-12-17T17:16:23"
+  },
+  {
+    "sr": 3,
+    "nsecode": "BLUESTONE",
+    "name": "Bluestone Jewellery and Lifestyle Ltd",
+    "bsecode": null,
+    "close": 754.25,
+    "per_chg": 3.34,
+    "volume": 522742,
+    "added_at": "2026-12-17T17:16:23"
   },
   {
     "sr": 1,
@@ -50,26 +70,6 @@
     "added_at": "2026-12-15T08:49:38"
   },
   {
-    "sr": 1,
-    "nsecode": "AZAD",
-    "name": "Azad Engineering Ltd",
-    "bsecode": "544061",
-    "close": 2707,
-    "per_chg": -0.48,
-    "volume": 312203,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 2,
-    "nsecode": "NAUKRI",
-    "name": "Info Edge (india) Limited",
-    "bsecode": "532777",
-    "close": 1275,
-    "per_chg": -0.62,
-    "volume": 555287,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
     "sr": 4,
     "nsecode": "DEEDEV",
     "name": "DEE Development Engineers Ltd",
@@ -98,45 +98,5 @@
     "per_chg": 11.47,
     "volume": 5086883,
     "added_at": "2026-12-11T04:33:15"
-  },
-  {
-    "sr": 1,
-    "nsecode": "APARINDS",
-    "name": "Apar Industries Limited",
-    "bsecode": "532259",
-    "close": 15817,
-    "per_chg": 1,
-    "volume": 171522,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 5,
-    "nsecode": "COCHINSHIP",
-    "name": "Cochin Shipyard Ltd",
-    "bsecode": "540678",
-    "close": 1148.9,
-    "per_chg": 0.52,
-    "volume": 2015472,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 6,
-    "nsecode": "DREDGECORP",
-    "name": "Dredging Corporation Of India Limited",
-    "bsecode": "523618",
-    "close": 834.35,
-    "per_chg": 3.21,
-    "volume": 273804,
-    "added_at": "2026-12-10T01:37:47"
-  },
-  {
-    "sr": 7,
-    "nsecode": "STALLION",
-    "name": "Stallion India Fluorochemicals Ltd",
-    "bsecode": "544342",
-    "close": 199.83,
-    "per_chg": 4.69,
-    "volume": 1351624,
-    "added_at": "2026-12-10T01:37:47"
   }
 ]

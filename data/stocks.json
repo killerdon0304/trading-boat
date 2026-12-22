@@ -1,6 +1,36 @@
 [
   {
     "sr": 1,
+    "nsecode": "JSWHL",
+    "name": "Jsw Holdings Limited",
+    "bsecode": "532642",
+    "close": 14743,
+    "per_chg": 16.8,
+    "volume": 496030,
+    "added_at": "2026-12-22T18:05:43"
+  },
+  {
+    "sr": 2,
+    "nsecode": "MAHSEAMLES",
+    "name": "Maharashtra Seamless Limited",
+    "bsecode": "500265",
+    "close": 513.4,
+    "per_chg": 0.03,
+    "volume": 296175,
+    "added_at": "2026-12-21T20:22:01"
+  },
+  {
+    "sr": 3,
+    "nsecode": "AEQUS",
+    "name": "Aequs Ltd",
+    "bsecode": "544634",
+    "close": 243.89,
+    "per_chg": 2.49,
+    "volume": 3067615,
+    "added_at": "2026-12-22T18:05:43"
+  },
+  {
+    "sr": 1,
     "nsecode": "TATVA",
     "name": "Tatva Chintan Pharma Chem Ltd",
     "bsecode": "543321",
@@ -30,16 +60,6 @@
     "added_at": "2026-12-21T20:22:01"
   },
   {
-    "sr": 4,
-    "nsecode": "MAHSEAMLES",
-    "name": "Maharashtra Seamless Limited",
-    "bsecode": "500265",
-    "close": 513.25,
-    "per_chg": 2.2,
-    "volume": 226291,
-    "added_at": "2026-12-21T20:22:01"
-  },
-  {
     "sr": 5,
     "nsecode": "ZYDUSWELL",
     "name": "Zydus Wellness Limited",
@@ -48,16 +68,6 @@
     "per_chg": 5.69,
     "volume": 477424,
     "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 1,
-    "nsecode": "SHRIPISTON",
-    "name": "Shriram Pistons & Rings Limited",
-    "bsecode": null,
-    "close": 4586.1,
-    "per_chg": 2.14,
-    "volume": 264403,
-    "added_at": "2026-12-15T08:49:38"
   },
   {
     "sr": 2,
@@ -138,25 +148,5 @@
     "per_chg": 3.34,
     "volume": 522742,
     "added_at": "2026-12-17T17:16:23"
-  },
-  {
-    "sr": 2,
-    "nsecode": "HNDFDS",
-    "name": "Hindustan Foods Ltd",
-    "bsecode": "519126",
-    "close": 570.05,
-    "per_chg": 2.24,
-    "volume": 275140,
-    "added_at": "2026-12-15T08:49:38"
-  },
-  {
-    "sr": 3,
-    "nsecode": "PANAMAPET",
-    "name": "Panama Petrochem Limited",
-    "bsecode": "524820",
-    "close": 462.05,
-    "per_chg": 1.71,
-    "volume": 160952,
-    "added_at": "2026-12-15T08:49:38"
   }
 ]

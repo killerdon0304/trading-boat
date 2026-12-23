@@ -1,6 +1,46 @@
 [
   {
     "sr": 1,
+    "nsecode": "ECLERX",
+    "name": "Eclerx Services Limited",
+    "bsecode": "532927",
+    "close": 1659.3,
+    "per_chg": 3.34,
+    "volume": 259377,
+    "added_at": "2026-12-23T18:02:04"
+  },
+  {
+    "sr": 2,
+    "nsecode": "AMAGI",
+    "name": "Amagi Media Labs Ltd",
+    "bsecode": "544679",
+    "close": 593.45,
+    "per_chg": 2.62,
+    "volume": 836608,
+    "added_at": "2026-12-23T18:02:04"
+  },
+  {
+    "sr": 3,
+    "nsecode": "MAHSEAMLES",
+    "name": "Maharashtra Seamless Limited",
+    "bsecode": "500265",
+    "close": 523.35,
+    "per_chg": 1.94,
+    "volume": 209545,
+    "added_at": "2026-12-21T20:22:01"
+  },
+  {
+    "sr": 4,
+    "nsecode": "IGARASHI",
+    "name": "Igarashi Motors India Limited",
+    "bsecode": "517380",
+    "close": 354.2,
+    "per_chg": 10.05,
+    "volume": 5163519,
+    "added_at": "2026-12-23T18:02:04"
+  },
+  {
+    "sr": 1,
     "nsecode": "JSWHL",
     "name": "Jsw Holdings Limited",
     "bsecode": "532642",
@@ -8,16 +48,6 @@
     "per_chg": 16.8,
     "volume": 496030,
     "added_at": "2026-12-22T18:05:43"
-  },
-  {
-    "sr": 2,
-    "nsecode": "MAHSEAMLES",
-    "name": "Maharashtra Seamless Limited",
-    "bsecode": "500265",
-    "close": 513.4,
-    "per_chg": 0.03,
-    "volume": 296175,
-    "added_at": "2026-12-21T20:22:01"
   },
   {
     "sr": 3,
@@ -88,16 +118,6 @@
     "per_chg": 3.99,
     "volume": 494410,
     "added_at": "2026-12-16T20:22:33"
-  },
-  {
-    "sr": 4,
-    "nsecode": "SUPRIYA",
-    "name": "Supriya Lifescience Ltd",
-    "bsecode": "543434",
-    "close": 692,
-    "per_chg": 0,
-    "volume": 125849,
-    "added_at": "2026-12-16T05:07:05"
   },
   {
     "sr": 5,

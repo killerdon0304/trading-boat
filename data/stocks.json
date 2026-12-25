@@ -118,45 +118,5 @@
     "per_chg": 5.69,
     "volume": 477424,
     "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 2,
-    "nsecode": "CEMPRO",
-    "name": "Cemindia Projects Ltd",
-    "bsecode": "509496",
-    "close": 1392.8,
-    "per_chg": 6.3,
-    "volume": 1160959,
-    "added_at": "2026-12-18T16:51:49"
-  },
-  {
-    "sr": 5,
-    "nsecode": "CONCORDBIO",
-    "name": "Concord Biotech Ltd",
-    "bsecode": "543960",
-    "close": 590.1,
-    "per_chg": 0.8,
-    "volume": 208357,
-    "added_at": "2026-12-18T16:51:49"
-  },
-  {
-    "sr": 6,
-    "nsecode": "UNICHEMLAB",
-    "name": "Unichem Laboratories Limited",
-    "bsecode": "506690",
-    "close": 576.3,
-    "per_chg": 3.25,
-    "volume": 15454868,
-    "added_at": "2026-12-18T16:51:49"
-  },
-  {
-    "sr": 7,
-    "nsecode": "STALLION",
-    "name": "Stallion India Fluorochemicals Ltd",
-    "bsecode": "544342",
-    "close": 190.66,
-    "per_chg": 4.76,
-    "volume": 716047,
-    "added_at": "2026-12-18T16:51:49"
   }
 ]

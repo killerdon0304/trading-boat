@@ -1,6 +1,16 @@
 [
   {
     "sr": 1,
+    "nsecode": "BLACKBUCK",
+    "name": "BlackBuck Ltd",
+    "bsecode": "544288",
+    "close": 530.1,
+    "per_chg": 1.27,
+    "volume": 196920,
+    "added_at": "2026-12-21T20:22:01"
+  },
+  {
+    "sr": 1,
     "nsecode": "JSWHL",
     "name": "Jsw Holdings Limited",
     "bsecode": "532642",
@@ -18,16 +28,6 @@
     "per_chg": 3.04,
     "volume": 139102,
     "added_at": "2026-12-24T17:52:18"
-  },
-  {
-    "sr": 3,
-    "nsecode": "MAHSEAMLES",
-    "name": "Maharashtra Seamless Limited",
-    "bsecode": "500265",
-    "close": 534.15,
-    "per_chg": 2.06,
-    "volume": 244883,
-    "added_at": "2026-12-21T20:22:01"
   },
   {
     "sr": 4,
@@ -78,45 +78,5 @@
     "per_chg": 2.49,
     "volume": 3067615,
     "added_at": "2026-12-22T18:05:43"
-  },
-  {
-    "sr": 1,
-    "nsecode": "TATVA",
-    "name": "Tatva Chintan Pharma Chem Ltd",
-    "bsecode": "543321",
-    "close": 1762.2,
-    "per_chg": 2.51,
-    "volume": 112576,
-    "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 2,
-    "nsecode": "ARROWGREEN",
-    "name": "Arrow Greentech Limited",
-    "bsecode": "516064",
-    "close": 734.1,
-    "per_chg": 3.41,
-    "volume": 113662,
-    "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 3,
-    "nsecode": "BLACKBUCK",
-    "name": "BlackBuck Ltd",
-    "bsecode": "544288",
-    "close": 537.25,
-    "per_chg": 0.33,
-    "volume": 238862,
-    "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 5,
-    "nsecode": "ZYDUSWELL",
-    "name": "Zydus Wellness Limited",
-    "bsecode": "531335",
-    "close": 458.45,
-    "per_chg": 5.69,
-    "volume": 477424,
-    "added_at": "2026-12-21T20:22:01"
   }
 ]

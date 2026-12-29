@@ -4,20 +4,10 @@
     "nsecode": "BLACKBUCK",
     "name": "BlackBuck Ltd",
     "bsecode": "544288",
-    "close": 530.1,
-    "per_chg": 1.27,
-    "volume": 196920,
+    "close": 540.9,
+    "per_chg": 2.04,
+    "volume": 287448,
     "added_at": "2026-12-21T20:22:01"
-  },
-  {
-    "sr": 1,
-    "nsecode": "JSWHL",
-    "name": "Jsw Holdings Limited",
-    "bsecode": "532642",
-    "close": 13734,
-    "per_chg": 1.37,
-    "volume": 60322,
-    "added_at": "2026-12-22T18:05:43"
   },
   {
     "sr": 2,
@@ -68,15 +58,5 @@
     "per_chg": 10.05,
     "volume": 5163519,
     "added_at": "2026-12-23T18:02:04"
-  },
-  {
-    "sr": 3,
-    "nsecode": "AEQUS",
-    "name": "Aequs Ltd",
-    "bsecode": "544634",
-    "close": 243.89,
-    "per_chg": 2.49,
-    "volume": 3067615,
-    "added_at": "2026-12-22T18:05:43"
   }
 ]

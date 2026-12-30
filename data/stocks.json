@@ -4,9 +4,9 @@
     "nsecode": "BLACKBUCK",
     "name": "BlackBuck Ltd",
     "bsecode": "544288",
-    "close": 540.9,
-    "per_chg": 2.04,
-    "volume": 287448,
+    "close": 545.45,
+    "per_chg": 0.84,
+    "volume": 780555,
     "added_at": "2026-12-21T20:22:01"
   },
   {
@@ -28,35 +28,5 @@
     "per_chg": 5.78,
     "volume": 12471146,
     "added_at": "2026-12-24T17:52:18"
-  },
-  {
-    "sr": 1,
-    "nsecode": "ECLERX",
-    "name": "Eclerx Services Limited",
-    "bsecode": "532927",
-    "close": 1659.3,
-    "per_chg": 3.34,
-    "volume": 259377,
-    "added_at": "2026-12-23T18:02:04"
-  },
-  {
-    "sr": 2,
-    "nsecode": "AMAGI",
-    "name": "Amagi Media Labs Ltd",
-    "bsecode": "544679",
-    "close": 593.45,
-    "per_chg": 2.62,
-    "volume": 836608,
-    "added_at": "2026-12-23T18:02:04"
-  },
-  {
-    "sr": 4,
-    "nsecode": "IGARASHI",
-    "name": "Igarashi Motors India Limited",
-    "bsecode": "517380",
-    "close": 354.2,
-    "per_chg": 10.05,
-    "volume": 5163519,
-    "added_at": "2026-12-23T18:02:04"
   }
 ]

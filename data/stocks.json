@@ -1,32 +1,32 @@
 [
   {
     "sr": 1,
-    "nsecode": "BLACKBUCK",
-    "name": "BlackBuck Ltd",
-    "bsecode": "544288",
-    "close": 545.45,
-    "per_chg": 0.84,
-    "volume": 780555,
-    "added_at": "2026-12-21T20:22:01"
+    "nsecode": "TBOTEK",
+    "name": "TBO Tek Ltd",
+    "bsecode": "544174",
+    "close": 1660.6,
+    "per_chg": 5.25,
+    "volume": 369698,
+    "added_at": "2026-12-31T18:55:05"
   },
   {
     "sr": 2,
-    "nsecode": "BHARATRAS",
-    "name": "Bharat Rasayan Limited",
-    "bsecode": "590021",
-    "close": 914.45,
-    "per_chg": 3.04,
-    "volume": 139102,
-    "added_at": "2026-12-24T17:52:18"
+    "nsecode": "BLACKBUCK",
+    "name": "BlackBuck Ltd",
+    "bsecode": "544288",
+    "close": 563.3,
+    "per_chg": 3.27,
+    "volume": 827311,
+    "added_at": "2026-12-21T20:22:01"
   },
   {
-    "sr": 4,
-    "nsecode": "AEROFLEX",
-    "name": "Aeroflex Industries Ltd",
-    "bsecode": "543972",
-    "close": 531.1,
-    "per_chg": 5.78,
-    "volume": 12471146,
-    "added_at": "2026-12-24T17:52:18"
+    "sr": 3,
+    "nsecode": "TRUALT",
+    "name": "TruAlt Bioenergy Ltd",
+    "bsecode": "544545",
+    "close": 288.4,
+    "per_chg": -0.22,
+    "volume": 107474,
+    "added_at": "2026-12-31T18:55:05"
   }
 ]

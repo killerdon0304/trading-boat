@@ -4,29 +4,49 @@
     "nsecode": "TBOTEK",
     "name": "TBO Tek Ltd",
     "bsecode": "544174",
-    "close": 1660.6,
-    "per_chg": 5.25,
-    "volume": 369698,
+    "close": 1647.6,
+    "per_chg": -0.78,
+    "volume": 110366,
     "added_at": "2026-12-31T18:55:05"
   },
   {
     "sr": 2,
-    "nsecode": "BLACKBUCK",
-    "name": "BlackBuck Ltd",
-    "bsecode": "544288",
-    "close": 563.3,
-    "per_chg": 3.27,
-    "volume": 827311,
-    "added_at": "2026-12-21T20:22:01"
+    "nsecode": "PREMEXPLN",
+    "name": "Premier Explosives Limited",
+    "bsecode": "526247",
+    "close": 562.2,
+    "per_chg": 1.26,
+    "volume": 183803,
+    "added_at": "2027-01-01T18:57:16"
   },
   {
     "sr": 3,
+    "nsecode": "LANDMARK",
+    "name": "Landmark Cars Ltd",
+    "bsecode": "543714",
+    "close": 450.15,
+    "per_chg": 3.14,
+    "volume": 41447,
+    "added_at": "2027-01-01T18:57:16"
+  },
+  {
+    "sr": 4,
+    "nsecode": "JNKINDIA",
+    "name": "JNK India Ltd",
+    "bsecode": "544167",
+    "close": 345.15,
+    "per_chg": 3.28,
+    "volume": 57543,
+    "added_at": "2027-01-01T18:57:16"
+  },
+  {
+    "sr": 5,
     "nsecode": "TRUALT",
     "name": "TruAlt Bioenergy Ltd",
     "bsecode": "544545",
-    "close": 288.4,
-    "per_chg": -0.22,
-    "volume": 107474,
+    "close": 305.1,
+    "per_chg": 5.79,
+    "volume": 1926045,
     "added_at": "2026-12-31T18:55:05"
   }
 ]
